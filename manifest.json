@@ -1,0 +1,27 @@
+{
+  "name": "ギモンポスト｜質問の付箋ボード",
+  "short_name": "ギモンポスト",
+  "description": "授業中に出た「？」を付箋のように集めるボード。先生がさっと書いても、端末を回して生徒が名前なしで書いても。「まだ・あとで答える・答えた」に分け、似た質問はまとめて、答えも書けます。大きく映す・Q&Aの印刷で、次の時間のはじめにまとめて返せま",
+  "id": "/gimon-post/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#f59e0b",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
